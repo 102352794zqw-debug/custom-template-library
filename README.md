@@ -1,6 +1,14 @@
-# 圣诞祝福视频模板合集
+# 定制模版库
 
-每套模板位于独立的同级目录，包含画面底片、可编辑字段、固定配乐、渲染脚本和成片预览。
+按节日选择系列。进入模板目录查看样片、定制字段和出片方法。
+
+## 跨年系列
+
+| 模板 | 可编辑内容 | 成片预览 |
+|---|---|---|
+| [新年，准时交接](new-year-handoff-template/) | 照片、收件人、祝福语、落款、可选语音 | [成片预览](new-year-handoff-template/preview/sample.mp4) |
+
+## 圣诞系列
 
 | 模板 | 可编辑内容 | 成片预览 |
 |---|---|---|
@@ -11,5 +19,3 @@
 | [圣诞邮局祝福贺卡](christmas-post-office-template/) | 照片、收件人、两行祝福、落款、可选语音 | [成片预览](christmas-post-office-template/preview/sample.mp4) |
 | [圣诞老人时装秀](santa-fashion-template/) | 照片、收件人、两行祝福、落款、可选语音 | [成片预览](santa-fashion-template/preview/sample.mp4) |
 | [猫咪偷礼物](cat-gift-template/) | 照片、收件人、两行祝福、落款、可选语音 | [成片预览](cat-gift-template/preview/sample.mp4) |
-
-后续模板新增为与以上目录并列的独立目录，并在本页登记预览。

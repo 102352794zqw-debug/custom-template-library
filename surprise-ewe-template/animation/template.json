@@ -1,0 +1,9 @@
+{
+ "id":"surprise-ewe","title":"咩？我才是新年礼物！","series":"跨年系列","price_spark":null,
+ "canvas":{"width":720,"height":1280,"fps":24},
+ "video_layer":{"segments":[{"file":"video/base.mp4","start":0,"dur":14}],"safe_zones":[{"id":"text","rect":[137,1006,452,190]}]},
+ "animation_layer":{"elements":[{"component":"gift-tag","source":"render.py","track":"animation/track.json","appear":10.542,"disappear":14,"fields":{"ship_to":"{ship_to}","greeting":"{greeting}","sign":"{sign}"}}]},
+ "audio_layer":{"bgm":{"file":"video/base.mp4","embedded":true,"locked":true},"sfx":[],"voice":{"at":7,"max":7,"extend_tail":false}},
+ "order_form":[{"key":"ship_to","type":"text","max":20,"required":true},{"key":"greeting","type":"text","max":45,"required":true},{"key":"sign","type":"text","max":24,"required":true},{"key":"voice","type":"audio","required":false,"max_sec":7}],
+ "qc":["336 frames","one audio stream","original soundtrack","track gift tag"]
+}

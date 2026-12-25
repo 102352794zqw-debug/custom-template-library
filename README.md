@@ -7,6 +7,7 @@
 | 模板 | 可编辑内容 | 成片预览 |
 |---|---|---|
 | [新年，准时交接](new-year-handoff-template/) | 照片、收件人、祝福语、落款、可选语音 | [成片预览](new-year-handoff-template/preview/sample.mp4) |
+| [喵一声，明年见！ Meow Year’s Eve](meow-year-template/) | 祝福语、落款、可选语音 | [成片预览](meow-year-template/preview/sample.mp4) |
 
 ## 圣诞系列
 

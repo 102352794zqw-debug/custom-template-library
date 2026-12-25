@@ -6,7 +6,7 @@
  {"component":"scatter","appear":0,"disappear":2.45,"photos":"{photos}"},
  {"component":"sphere","appear":2.45,"disappear":7.1,"photos":"{photos}"},
  {"component":"montage","appear":7.1,"disappear":13.3,"photos":"{photos}"},
- {"component":"clock","appear":0,"disappear":13.3,"fixed":["2026","一些回忆"]},
+ {"component":"clock","appear":0,"disappear":13.3,"fixed":["2026","little moments"]},
  {"component":"ending","appear":13.3,"disappear":16.5,"fixed":["2027"],"photo":"{photos[11]}","greeting":"{greeting}"}]},
  "audio_layer":{"bgm":{"file":"audio/music.wav","locked":true,"start":0,"dur":16.5},"sfx":[],"voice":null},
  "order_form":[{"key":"photos","type":"image","multiple":true,"min":12,"max":12,"required":true},{"key":"greeting","type":"textarea","label":"对2027年的祝福语","maxLines":2,"maxLengthPerLine":32,"required":true}]

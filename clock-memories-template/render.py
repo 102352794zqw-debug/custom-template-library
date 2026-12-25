@@ -12,7 +12,7 @@ if hashlib.sha256(music.read_bytes()).hexdigest()!="532495a127e99776e75070188518
 if set(data)!={'photos','greeting'} or not isinstance(data['photos'],list) or len(data['photos'])!=12:raise ValueError("仅允许12张照片与祝福语")
 wish=data['greeting'].strip().splitlines()
 if not 1<=len(wish)<=2 or any(not x.strip() or len(x)>32 for x in wish):raise ValueError("祝福语限1至2行，每行1至32字")
-cfg=dict(font='/System/Library/Fonts/Supplemental/Bradley Hand Bold.ttf',title='一些回忆',wish=wish+[''])
+cfg=dict(font='/System/Library/Fonts/Supplemental/Bradley Hand Bold.ttf',title='little moments',wish=wish+[''])
 cn='/System/Library/Fonts/PingFang.ttc'
 pics=[np.asarray(ImageOps.fit(ImageOps.exif_transpose(Image.open(order.parent/i)).convert('RGB'),(W,H),Image.Resampling.LANCZOS)) for i in data["photos"]]
 small=[c.resize(p,(180,320),interpolation=c.INTER_AREA) for p in pics]
@@ -50,7 +50,7 @@ def clockmark(t):
  for r,a in [(39,2*pi*t/1.9),(27,2*pi*t/22.8+1)]:
   d.line((647,125,647+r*sin(a),125-r*cos(a)),255,6)
  d.ellipse((641,119,653,131),fill=255)
- d.text((720,243),cfg['title'],255,ImageFont.truetype(cn,62),anchor='mm')
+ d.text((720,243),cfg['title'],255,ImageFont.truetype(cfg["font"],68),anchor='mm')
  m=m.resize((720,160),Image.Resampling.LANCZOS)
  return np.array(m)[:,:,None]/np.float32(255),np.array(m.filter(ImageFilter.GaussianBlur(5)))[:,:,None]/np.float32(300)
 def frame(t):

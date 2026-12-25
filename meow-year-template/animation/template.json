@@ -519,6 +519,14 @@
       "at": 11.4,
       "max": 8,
       "extend_tail": true
+    },
+    "original": {
+      "file": "audio/original.m4a",
+      "locked": true,
+      "required": true,
+      "editable": false,
+      "start": 0,
+      "duck_on_voice": true
     }
   },
   "order_form": [

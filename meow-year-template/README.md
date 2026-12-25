@@ -22,6 +22,6 @@ Use short words for best readability. The renderer wraps the greeting and reduce
 
 1. Video · The supplied scene shows a cat replacing the snow digit 6 with 7, then lifting a blank sign. The year is fixed. The silent plate runs 15.1 seconds at 720 × 1280, 30 fps.
 2. Lettering · The lower sign stays blank until the reveal. Each tracking entry gives the bottom center x, y and scale at the original 24 fps. The text moves with the sign. [Caveat](https://github.com/google/fonts/tree/main/ofl/caveat) is bundled under the [SIL OFL](animation/fonts/OFL.txt).
-3. Audio · No background track. A recording adds one AAC track. The final frame holds if needed, up to 19.4 seconds total.
+3. Audio · The original soundtrack is fixed and always included. Orders cannot mute, replace or adjust it. Optional voice messages mix over the original, lowering it during speech. The output has one AAC track. The final frame holds if needed, up to 19.4 seconds total.
 
 The source video belongs to its respective rights holder. Confirm permission for commercial use and redistribution before release. Use only authorized recordings.

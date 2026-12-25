@@ -11,7 +11,7 @@
 | [咩？我才是新年礼物！](surprise-ewe-template/) | 收件人、祝福语、落款、可选语音（固定原声） | [成片预览](surprise-ewe-template/preview/sample.mp4) |
 | [倒带一下，明年见！](rewind-2026-template/) | 12 张照片、2026 回顾、2027 展望（固定配乐） | [成片预览](rewind-2026-template/preview/sample.mp4) |
 | [2027，新年祝福](new-year-wishes-2027-template/) | 照片、收件人、祝福语、落款、可选语音 | [成片预览](new-year-wishes-2027-template/preview/sample.mp4) |
-| [把 2026 拨回去](clock-memories-template/) | 12 张照片、对 2027 年的祝福语（固定配乐） | [成片预览](clock-memories-template/preview/sample.mp4) |
+| [把 2026 拨回去](clock-memories-template/) | 12 张照片、对 2027 年的祝福语（固定配乐） | [英文样片](clock-memories-template/preview/sample.mp4) |
 | [零点，城堡替我说](midnight-castle-template/) | 收件人、祝福语、落款、可选语音（固定原声） | [成片预览](midnight-castle-template/preview/sample.mp4) |
 
 ## 圣诞系列

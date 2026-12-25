@@ -4,7 +4,7 @@
 
 把时钟往回拨，十二张照片从黑色背景里飞出来。最后一张留给 2027 年的愿望。
 
-[成片预览](preview/sample.mp4) · [封面](preview/cover.jpg) · [字段定义](animation/template.json) · [示例订单](example.json)
+[英文样片](preview/sample.mp4) · [封面](preview/cover.jpg) · [字段定义](animation/template.json) · [示例订单](example.json)
 
 ![分镜](preview/timeline.png)
 

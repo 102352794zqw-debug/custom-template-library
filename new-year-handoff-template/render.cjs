@@ -18,8 +18,21 @@ async function render(){
  const tmp=fs.mkdtempSync(path.join(require('os').tmpdir(),'handoff-'))
  try{
  for(let i=0;i<93;i++){draw(i/30);fs.writeFileSync(path.join(tmp,i+'.jpg'),cv.toBuffer('image/jpeg',96))}
- const audio=cfg.voice?['-i',asset(cfg.voice)]:['-f','lavfi','-i','anullsrc=r=48000:cl=stereo']
- run(ff,['-loglevel','error','-y','-i',path.join(__dirname,'video/base.mp4'),'-framerate','30','-i',path.join(tmp,'%d.jpg'),...audio,'-filter_complex','[0:v]trim=end_frame=357,setpts=PTS-STARTPTS[v];[1:v]format=yuv420p,setsar=1[e];[v][e]concat=n=2:v=1:a=0[film];[2:a:0]atrim=duration=8,asetpts=PTS-STARTPTS,aformat=channel_layouts=stereo,afade=t=out:st=7.9:d=0.1,adelay=7000|7000,apad,atrim=duration=15[a]','-map','[film]','-map','[a]','-c:v','libx264','-crf','21','-preset','fast','-c:a','aac','-ar','48000','-movflags','+faststart','-t','15',out],{stdio:'inherit'})
+ const music=path.join(__dirname,'audio/background.m4a')
+ const inputs=['-i',music]
+ let audioMap=['-map','2:a:0','-c:a','copy']
+ let filters='[0:v]trim=end_frame=357,setpts=PTS-STARTPTS[v];[1:v]format=yuv420p,setsar=1[e];[v][e]concat=n=2:v=1:a=0[film]'
+ if(cfg.voice){
+  const raw=path.join(tmp,'voice.pcm')
+  run(ff,['-loglevel','error','-i',asset(cfg.voice),'-map','0:a:0','-t','8','-ar','48000','-ac','1','-f','s16le',raw])
+  const dur=fs.statSync(raw).size/96000
+  if(!dur)throw Error('Empty voice recording')
+  inputs.push('-f','s16le','-ar','48000','-ac','1','-i',raw)
+  const end=7+dur
+  filters+=`;[2:a]aresample=48000,volume='1-0.683772*max(0,min(1,min((t-6.85)/0.15,(${end+0.25}-t)/0.25)))':eval=frame[bed];[3:a]afade=t=out:st=${Math.max(0,dur-0.06)}:d=0.06,pan=stereo|c0=c0|c1=c0,adelay=7000|7000,apad[voc];[bed][voc]amix=inputs=2:duration=first,volume=2,alimiter=limit=0.96:level=false[mix]`
+  audioMap=['-map','[mix]','-c:a','aac','-b:a','192k']
+ }
+ run(ff,['-loglevel','error','-y','-i',path.join(__dirname,'video/base.mp4'),'-framerate','30','-i',path.join(tmp,'%d.jpg'),...inputs,'-filter_complex',filters,'-map','[film]',...audioMap,'-c:v','libx264','-crf','21','-preset','fast','-movflags','+faststart','-t','15',out],{stdio:'inherit'})
  }finally{fs.rmSync(tmp,{recursive:true,force:true})}
 }
 render().catch(e=>{console.error(e);process.exitCode=1})

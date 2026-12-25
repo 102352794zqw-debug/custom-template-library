@@ -3,7 +3,7 @@
  "canvas":{"width":720,"height":1280,"fps":30},
  "video_layer":{"segments":[{"file":"video/base.mp4","start":0,"dur":15}],"safe_zones":[{"id":"photo","rect":[92,217,536,402]},{"id":"text","rect":[106,696,508,365]}]},
  "animation_layer":{"font":"animation/fonts/patrickhand.ttf","elements":[{"component":"envelope-card","source":"animation/draw.js","appear":11.9,"disappear":15,"settle":12.97,"fields":{"photo":"{photo}","ship_to":"{ship_to}","greeting":"{greeting}","sign":"{sign}"}}]},
- "audio_layer":{"bgm":null,"sfx":[],"voice":{"at":7,"max":8,"extend_tail":false}},
+ "audio_layer":{"bgm":{"file":"audio/background.m4a","locked":true,"editable":false,"in_at":0},"sfx":[],"voice":{"at":7,"max":8,"duck_bgm_db":-10,"extend_tail":false}},
  "order_form":[{"key":"photo","type":"image","required":true},{"key":"ship_to","type":"text","max":24,"required":true},{"key":"greeting","type":"textarea","max":96,"required":true},{"key":"sign","type":"text","max":24,"required":true},{"key":"voice","type":"audio","required":false,"max_sec":8}],
  "qc":["450 frames","one audio stream","check card safe zones"]
 }

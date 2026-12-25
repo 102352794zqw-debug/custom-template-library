@@ -1,0 +1,12 @@
+{
+  "id":"new-year-wishes-2027","title":"2027，新年祝福","series":"跨年系列","price_spark":null,
+  "canvas":{"width":720,"height":1280,"fps":30,"duration":18},
+  "video_layer":{"segments":[{"file":"video/base.mp4","start":0,"dur":18}],
+    "safe_zones":[{"id":"sky","rect":[30,14,660,190]},{"id":"photo","rect":[202,311,316,316]},{"id":"ship_to","rect":[125,669,470,76]},{"id":"greeting","rect":[106,745,508,165]},{"id":"sign","rect":[136,912,448,85]}]},
+  "animation_layer":{"font":"animation/fonts/Caveat.ttf","elements":[
+    {"component":"gold-particle-title","source":"animation/draw.js","appear":11.45,"disappear":18,"text":"Happy New Year"},
+    {"component":"letter","source":"animation/draw.js","appear":11.45,"settle":11.81,"disappear":18,"fields":{"photo":"{photo}","ship_to":"{ship_to}","greeting":"{greeting}","sign":"{sign}"}}]},
+  "audio_layer":{"bgm":null,"sfx":[],"voice":{"at":10,"max":8,"extend_tail":false}},
+  "order_form":[{"key":"photo","type":"image","required":true,"aspect_ratio":"1:1"},{"key":"ship_to","type":"text","max":24,"required":true},{"key":"greeting","type":"textarea","max":96,"max_lines":4,"required":true},{"key":"sign","type":"text","max":24,"required":true},{"key":"voice","type":"audio","required":false,"max_sec":8}],
+  "qc":["540 frames","one AAC track","square center crop","title above the letter"]
+}

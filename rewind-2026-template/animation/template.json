@@ -1,0 +1,253 @@
+{
+  "id": "rewind-2026",
+  "title": "倒带一下，明年见！",
+  "series": "跨年系列",
+  "price_spark": null,
+  "canvas": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "duration": 24
+  },
+  "video_layer": {
+    "segments": [
+      {
+        "file": "video/base.mp4",
+        "start": 0,
+        "dur": 5
+      }
+    ],
+    "safe_zones": [
+      {
+        "id": "photo",
+        "rect": [
+          0,
+          160,
+          720,
+          960
+        ]
+      },
+      {
+        "id": "message",
+        "rect": [
+          40,
+          412,
+          640,
+          136
+        ]
+      }
+    ]
+  },
+  "animation_layer": {
+    "fixed": [
+      "2026 MOMENTS",
+      "Memories of 2026",
+      "2026",
+      "2027"
+    ],
+    "elements": [
+      {
+        "component": "image",
+        "field": "{photo_01}",
+        "appear": 5,
+        "disappear": 6,
+        "fit": "cover"
+      },
+      {
+        "component": "image",
+        "field": "{photo_02}",
+        "appear": 6,
+        "disappear": 7,
+        "fit": "cover"
+      },
+      {
+        "component": "image",
+        "field": "{photo_03}",
+        "appear": 7,
+        "disappear": 8,
+        "fit": "cover"
+      },
+      {
+        "component": "image",
+        "field": "{photo_04}",
+        "appear": 8,
+        "disappear": 8.5,
+        "fit": "cover"
+      },
+      {
+        "component": "image",
+        "field": "{photo_05}",
+        "appear": 8.5,
+        "disappear": 9.5,
+        "fit": "cover"
+      },
+      {
+        "component": "image",
+        "field": "{photo_06}",
+        "appear": 9.5,
+        "disappear": 10.5,
+        "fit": "cover"
+      },
+      {
+        "component": "image",
+        "field": "{photo_07}",
+        "appear": 10.5,
+        "disappear": 11.5,
+        "fit": "cover"
+      },
+      {
+        "component": "image",
+        "field": "{photo_08}",
+        "appear": 11.5,
+        "disappear": 12,
+        "fit": "cover"
+      },
+      {
+        "component": "image",
+        "field": "{photo_09}",
+        "appear": 12,
+        "disappear": 13,
+        "fit": "cover"
+      },
+      {
+        "component": "image",
+        "field": "{photo_10}",
+        "appear": 13,
+        "disappear": 14,
+        "fit": "cover"
+      },
+      {
+        "component": "image",
+        "field": "{photo_11}",
+        "appear": 14,
+        "disappear": 15,
+        "fit": "cover"
+      },
+      {
+        "component": "image",
+        "field": "{photo_12}",
+        "appear": 15,
+        "disappear": 24,
+        "fit": "cover"
+      },
+      {
+        "component": "title",
+        "text": "Memories of 2026",
+        "appear": 5,
+        "disappear": 15
+      },
+      {
+        "component": "year-roll",
+        "years": [
+          2026,
+          2027
+        ],
+        "appear": 15,
+        "transition": [
+          18.5,
+          19.5
+        ],
+        "disappear": 24
+      },
+      {
+        "component": "text",
+        "field": "{review}",
+        "appear": 15.25,
+        "disappear": 19
+      },
+      {
+        "component": "text",
+        "field": "{wish}",
+        "appear": 19,
+        "disappear": 24
+      }
+    ]
+  },
+  "audio_layer": {
+    "bgm": "audio/fixed.m4a",
+    "locked": true,
+    "voice": null,
+    "sfx": []
+  },
+  "order_form": [
+    {
+      "key": "photo_01",
+      "type": "image",
+      "required": true
+    },
+    {
+      "key": "photo_02",
+      "type": "image",
+      "required": true
+    },
+    {
+      "key": "photo_03",
+      "type": "image",
+      "required": true
+    },
+    {
+      "key": "photo_04",
+      "type": "image",
+      "required": true
+    },
+    {
+      "key": "photo_05",
+      "type": "image",
+      "required": true
+    },
+    {
+      "key": "photo_06",
+      "type": "image",
+      "required": true
+    },
+    {
+      "key": "photo_07",
+      "type": "image",
+      "required": true
+    },
+    {
+      "key": "photo_08",
+      "type": "image",
+      "required": true
+    },
+    {
+      "key": "photo_09",
+      "type": "image",
+      "required": true
+    },
+    {
+      "key": "photo_10",
+      "type": "image",
+      "required": true
+    },
+    {
+      "key": "photo_11",
+      "type": "image",
+      "required": true
+    },
+    {
+      "key": "photo_12",
+      "type": "image",
+      "required": true
+    },
+    {
+      "key": "review",
+      "type": "text",
+      "required": true,
+      "max": 48,
+      "label": "2026 回顾"
+    },
+    {
+      "key": "wish",
+      "type": "text",
+      "required": true,
+      "max": 48,
+      "label": "2027 展望"
+    }
+  ],
+  "qc": [
+    "720 frames",
+    "one fixed AAC track",
+    "hold final frame"
+  ]
+}

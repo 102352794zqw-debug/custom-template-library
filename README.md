@@ -9,6 +9,7 @@
 | [新年，准时交接](new-year-handoff-template/) | 照片、收件人、祝福语、落款、可选语音 | [成片预览](new-year-handoff-template/preview/sample.mp4) |
 | [喵一声，明年见！ Meow Year’s Eve](meow-year-template/) | 祝福语、落款、可选语音 | [成片预览](meow-year-template/preview/sample.mp4) |
 | [咩？我才是新年礼物！](surprise-ewe-template/) | 收件人、祝福语、落款、可选语音（固定原声） | [成片预览](surprise-ewe-template/preview/sample.mp4) |
+| [倒带一下，明年见！](rewind-2026-template/) | 12 张照片、2026 回顾、2027 展望（固定配乐） | [成片预览](rewind-2026-template/preview/sample.mp4) |
 
 ## 圣诞系列
 

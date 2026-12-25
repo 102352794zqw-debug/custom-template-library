@@ -1,0 +1,9 @@
+{
+ "id":"midnight-castle","title":"零点，城堡替我说","series":"跨年系列","price_spark":null,
+ "canvas":{"width":720,"height":1280,"fps":24},
+ "video_layer":{"segments":[{"file":"video/base.mp4","start":0,"dur":20.041667}],"safe_zones":[{"id":"text","rect":[48,520,624,326]}]},
+ "fixed":{"title":"Happy New Year!","year":"2027","countdown":"3, 2, 1","music_locked":true},
+ "animation_layer":{"font":"animation/fonts/patrickhand.ttf","elements":[{"component":"letter","source":"animation/draw.js","appear":4.7,"settle":5.5,"disappear":20.041667,"fields":{"ship_to":"{ship_to}","greeting":"{greeting}","sign":"{sign}"}}]},
+ "audio_layer":{"bgm":{"source":"video/base.mp4","embedded":true,"editable":false},"sfx":[],"voice":{"at":7,"max":8,"extend_tail":false}},
+ "order_form":[{"key":"ship_to","type":"text","max":24,"required":true},{"key":"greeting","type":"textarea","max":84,"required":true},{"key":"sign","type":"text","max":24,"required":true},{"key":"voice","type":"audio","required":false,"max_sec":8}]
+}
